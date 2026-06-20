@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+    <link rel="stylesheet" href="/static/mini.css">
+</head>
+<body>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/projects">Projects</a>
+    <a href="/contact">Contact</a>
+</nav>
+
+<div class="container">
+    <div class="card">
+        <h1>Contact Me</h1>
+
+        <form method="POST">
+
+            <label>Name</label><br>
+            <input type="text" name="username" required><br><br>
+
+            <label>Email</label><br>
+            <input type="email" name="email" required><br><br>
+
+            <label>Message</label><br>
+            <textarea name="message" rows="5" required></textarea><br><br>
+
+            <button type="submit">Send</button>
+
+        </form>
+
+        <h3>{{ message }}</h3>
+        
+    </div>
+</div>
+
+</body>
+</html>
